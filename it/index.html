@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LBM project · Venture builder</title>
+    <meta
+      name="description"
+      content="LBM project — un collettivo di freelance indipendenti, dall'Europa, che costruisce prodotti digitali B2B e venture AI end-to-end."
+    />
+    <link rel="alternate" hreflang="en" href="../en/" />
+    <link rel="alternate" hreflang="it" href="../it/" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <nav class="lang-switch" aria-label="Lingua">
+      <a href="../en/">EN</a>
+      <a href="../it/" class="active" aria-current="page">IT</a>
+    </nav>
+
+    <main>
+      <header class="hero">
+        <p class="eyebrow">lbm project</p>
+        <h1>
+          Venture builder.
+          <span
+            >Un collettivo di freelance che rilascia prodotti digitali B2B e
+            venture AI.</span
+          >
+        </h1>
+        <p class="lede">
+          LBM project è un gruppo di freelance indipendenti, dall'Europa. Ci
+          uniamo intorno a ogni venture e la portiamo dall'idea alla
+          produzione: prodotto, codice e le persone che la tengono in vita.
+        </p>
+        <p class="status">Aperti · costruiamo &amp; cerchiamo partner</p>
+      </header>
+
+      <section>
+        <h2>Stack</h2>
+        <div class="stack" id="stack"></div>
+      </section>
+
+      <section>
+        <h2>Come lavoriamo</h2>
+        <div class="projects" id="process"></div>
+      </section>
+
+      <section class="contact">
+        <h2>Contatti</h2>
+        <p class="contact-intro">
+          Hai un'idea, un brief o una venture da far partire? Scrivici.
+        </p>
+        <ul>
+          <li>
+            <a href="mailto:info@lbmproject.it"
+              >info@lbmproject.it</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        <span id="copyright"></span>
+      </footer>
+    </main>
+
+    <script>
+      const stack = [
+        {
+          domain: "Web",
+          tech: "Next.js",
+          note: "App Router, React Server Components, TypeScript end-to-end.",
+        },
+        {
+          domain: "Database",
+          tech: "PostgreSQL",
+          note: "Progettazione schema, indici, migrazioni, ottimizzazione query.",
+        },
+        {
+          domain: "Mobile",
+          tech: "Expo · React Native",
+          note: "Cross-platform iOS / Android con moduli nativi quando serve.",
+        },
+        {
+          domain: "Dati",
+          tech: "Python",
+          note: "Pipeline, analisi, ML: pandas, NumPy, FastAPI, scikit-learn.",
+        },
+        {
+          domain: "AI",
+          tech: "App LLM · RAG · agenti",
+          note: "Prodotti AI applicati dal prototipo alla produzione: retrieval, tool-use, evals.",
+        },
+        {
+          domain: "Embedded",
+          tech: "C++ · STM32 · OpenSTLinux",
+          note: "Microcontrollori STM32 e application processor STM32MP. C++ real-time, firmware bare-metal e OpenSTLinux sul lato Linux.",
+        },
+      ];
+
+      const process = [
+        {
+          title: "Dall'idea al prodotto.",
+          year: "30 giorni",
+          description:
+            "In 30 giorni hai il prodotto che vuoi vendere — progettato, costruito e pronto al lancio.",
+        },
+      ];
+
+      const escapeHtml = (s) =>
+        s.replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[c]
+        );
+
+      document.getElementById("stack").innerHTML = stack
+        .map(
+          (s) => `
+            <div class="stack-item">
+              <span class="stack-domain">${escapeHtml(s.domain)}</span>
+              <span class="stack-tech">${escapeHtml(s.tech)}</span>
+              <span class="stack-note">${escapeHtml(s.note)}</span>
+            </div>`
+        )
+        .join("");
+
+      document.getElementById("process").innerHTML = process
+        .map(
+          (p) => `
+            <article class="project">
+              <div class="project-title">
+                <strong>${escapeHtml(p.title)}</strong>
+                <span>${escapeHtml(p.year)}</span>
+              </div>
+              <p>${escapeHtml(p.description)}</p>
+            </article>`
+        )
+        .join("");
+
+      document.getElementById("copyright").textContent =
+        "© " + new Date().getFullYear() + " LBM project";
+    </script>
+  </body>
+</html>
