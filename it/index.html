@@ -3,148 +3,204 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>LBM project · Venture builder</title>
+    <title>LBM project · Prodotti B2B e venture AI in 30 giorni</title>
     <meta
       name="description"
-      content="LBM project — un collettivo di freelance indipendenti, dall'Europa, che costruisce prodotti digitali B2B e venture AI end-to-end."
+      content="LBM project è un collettivo europeo di builder indipendenti che trasforma idee per prodotti B2B e venture AI in prodotti pronti al lancio in 30 giorni."
     />
+    <meta name="theme-color" content="#0a0a0b" />
     <link rel="alternate" hreflang="en" href="../en/" />
     <link rel="alternate" hreflang="it" href="../it/" />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
-    <nav class="lang-switch" aria-label="Lingua">
-      <a href="../en/">EN</a>
-      <a href="../it/" class="active" aria-current="page">IT</a>
-    </nav>
+    <a class="skip-link" href="#main-content">Vai al contenuto</a>
 
-    <main>
+    <header class="site-header">
+      <a class="brand" href="../it/" aria-label="Homepage LBM project">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>LBM project</span>
+      </a>
+      <nav class="lang-switch" aria-label="Lingua">
+        <a href="../en/" lang="en">EN</a>
+        <a href="../it/" class="active" aria-current="page">IT</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
       <header class="hero">
-        <p class="eyebrow">lbm project</p>
-        <h1>
-          Venture builder.
-          <span
-            >Un collettivo di freelance che rilascia prodotti digitali B2B e
-            venture AI.</span
-          >
-        </h1>
-        <p class="lede">
-          LBM project è un gruppo di freelance indipendenti, dall'Europa. Ci
-          uniamo intorno a ogni venture e la portiamo dall'idea alla
-          produzione: prodotto, codice e le persone che la tengono in vita.
-        </p>
-        <p class="status">Aperti · costruiamo &amp; cerchiamo partner</p>
+        <div class="hero-copy">
+          <p class="eyebrow">Venture builder europeo</p>
+          <h1>
+            Dall’idea al prodotto.
+            <span>In 30 giorni.</span>
+          </h1>
+          <p class="lede">
+            LBM project è un collettivo di builder indipendenti che realizza
+            prodotti digitali B2B e venture AI, dalla direzione di prodotto al
+            codice in produzione.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:info@lbmproject.it"
+              >Parliamone</a
+            >
+            <a class="button button-secondary" href="#capabilities"
+              >Scopri le competenze</a
+            >
+          </div>
+          <p class="status">Disponibili per progetti e partnership selezionati</p>
+        </div>
+
+        <aside class="hero-stat" aria-label="Promessa di prodotto in 30 giorni">
+          <span class="stat-label">Dall’idea a un prodotto pronto al lancio</span>
+          <div>
+            <strong class="stat-number">30</strong>
+            <span class="stat-unit">giorni</span>
+          </div>
+          <p class="stat-note">
+            Un progetto mirato, costruito intorno al prodotto più essenziale che
+            valga la pena vendere.
+          </p>
+        </aside>
       </header>
 
-      <section>
-        <h2>Stack</h2>
-        <div class="stack" id="stack"></div>
+      <section id="capabilities" aria-labelledby="capabilities-title">
+        <div class="section-heading">
+          <p class="section-kicker">Cosa costruiamo</p>
+          <div>
+            <h2 id="capabilities-title">
+              Un solo collettivo, per tutto il prodotto.
+            </h2>
+            <p class="section-copy">
+              Formiamo il gruppo di professionisti senior più adatto a ogni
+              venture, unendo prodotto, software, AI, dati e hardware quando il
+              progetto lo richiede.
+            </p>
+          </div>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability">
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="15" rx="2"></rect>
+                <path d="M3 9h18M8 19v2M16 19v2M6 21h12"></path>
+              </svg>
+            </div>
+            <h3>Prodotti digitali</h3>
+            <p>
+              Piattaforme B2B, applicazioni web ed esperienze mobile pensate per
+              validare, vendere e crescere.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologie per prodotti digitali">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Expo</li>
+            </ul>
+          </article>
+
+          <article class="capability">
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path>
+                <circle cx="12" cy="12" r="5"></circle>
+                <path d="m5.6 5.6 2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"></path>
+              </svg>
+            </div>
+            <h3>AI applicata e dati</h3>
+            <p>
+              Prodotti AI e sistemi dati utili, costruiti con retrieval, agenti,
+              valutazioni, analytics e pipeline affidabili.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologie AI e dati">
+              <li>App LLM</li>
+              <li>RAG</li>
+              <li>Python</li>
+              <li>FastAPI</li>
+            </ul>
+          </article>
+
+          <article class="capability">
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                <path d="M9 1v5M15 1v5M9 18v5M15 18v5M1 9h5M18 9h5M1 15h5M18 15h5"></path>
+                <path d="M10 10h4v4h-4z"></path>
+              </svg>
+            </div>
+            <h3>Sistemi connessi</h3>
+            <p>
+              Software embedded e prodotti edge che collegano dispositivi,
+              sistemi Linux, servizi cloud e applicazioni per gli utenti.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologie per sistemi connessi">
+              <li>C++</li>
+              <li>STM32</li>
+              <li>OpenSTLinux</li>
+              <li>Edge</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
-      <section>
-        <h2>Come lavoriamo</h2>
-        <div class="projects" id="process"></div>
+      <section aria-labelledby="promise-title">
+        <div class="section-heading">
+          <p class="section-kicker">Come lavoriamo</p>
+          <div>
+            <h2 id="promise-title">Una scadenza che obbliga alla chiarezza.</h2>
+            <p class="section-copy">
+              Trenta giorni non sono una trovata. Servono a tenere il perimetro
+              chiaro, il team unito e ogni decisione orientata a portare un
+              prodotto reale nelle mani dei clienti.
+            </p>
+          </div>
+        </div>
+
+        <article class="promise">
+          <div aria-hidden="true">
+            <strong class="promise-number">30</strong>
+            <span class="promise-unit">giorni mirati</span>
+          </div>
+          <div class="promise-content">
+            <h3>Il prodotto che vuoi vendere, pronto al lancio.</h3>
+            <p class="promise-intro">
+              Definiamo l’opportunità, formiamo il team giusto e costruiamo
+              end-to-end. Al trentesimo giorno hai un prodotto funzionante e
+              una direzione chiara.
+            </p>
+            <ul class="promise-points">
+              <li><span>01</span>Focalizzato sulla release minima di valore</li>
+              <li><span>02</span>Costruito da specialisti senior che lavorano insieme</li>
+              <li><span>03</span>Pronto da lanciare, trasferire o far evolvere</li>
+            </ul>
+          </div>
+        </article>
       </section>
 
-      <section class="contact">
-        <h2>Contatti</h2>
-        <p class="contact-intro">
-          Hai un'idea, un brief o una venture da far partire? Scrivici.
-        </p>
-        <ul>
-          <li>
-            <a href="mailto:info@lbmproject.it"
-              >info@lbmproject.it</a
-            >
-          </li>
-        </ul>
+      <section class="contact" aria-labelledby="contact-title">
+        <div>
+          <span class="section-kicker">Partiamo da qui</span>
+          <h2 id="contact-title">
+            Portaci l’idea. Noi portiamo chi sa costruirla.
+          </h2>
+          <p class="contact-intro">
+            Condividi un brief, un problema o una venture agli inizi. Ti diremo
+            rapidamente se un progetto di 30 giorni è la scelta giusta.
+          </p>
+        </div>
+        <a class="button button-primary contact-link" href="mailto:info@lbmproject.it"
+          >info@lbmproject.it</a
+        >
       </section>
 
       <footer>
-        <span id="copyright"></span>
+        <span id="copyright">© 2026 LBM project</span>
+        <a href="mailto:info@lbmproject.it">Europa · info@lbmproject.it</a>
       </footer>
     </main>
 
     <script>
-      const stack = [
-        {
-          domain: "Web",
-          tech: "Next.js",
-          note: "App Router, React Server Components, TypeScript end-to-end.",
-        },
-        {
-          domain: "Database",
-          tech: "PostgreSQL",
-          note: "Progettazione schema, indici, migrazioni, ottimizzazione query.",
-        },
-        {
-          domain: "Mobile",
-          tech: "Expo · React Native",
-          note: "Cross-platform iOS / Android con moduli nativi quando serve.",
-        },
-        {
-          domain: "Dati",
-          tech: "Python",
-          note: "Pipeline, analisi, ML: pandas, NumPy, FastAPI, scikit-learn.",
-        },
-        {
-          domain: "AI",
-          tech: "App LLM · RAG · agenti",
-          note: "Prodotti AI applicati dal prototipo alla produzione: retrieval, tool-use, evals.",
-        },
-        {
-          domain: "Embedded",
-          tech: "C++ · STM32 · OpenSTLinux",
-          note: "Microcontrollori STM32 e application processor STM32MP. C++ real-time, firmware bare-metal e OpenSTLinux sul lato Linux.",
-        },
-      ];
-
-      const process = [
-        {
-          title: "Dall'idea al prodotto.",
-          year: "30 giorni",
-          description:
-            "In 30 giorni hai il prodotto che vuoi vendere — progettato, costruito e pronto al lancio.",
-        },
-      ];
-
-      const escapeHtml = (s) =>
-        s.replace(
-          /[&<>"']/g,
-          (c) =>
-            ({
-              "&": "&amp;",
-              "<": "&lt;",
-              ">": "&gt;",
-              '"': "&quot;",
-              "'": "&#39;",
-            })[c]
-        );
-
-      document.getElementById("stack").innerHTML = stack
-        .map(
-          (s) => `
-            <div class="stack-item">
-              <span class="stack-domain">${escapeHtml(s.domain)}</span>
-              <span class="stack-tech">${escapeHtml(s.tech)}</span>
-              <span class="stack-note">${escapeHtml(s.note)}</span>
-            </div>`
-        )
-        .join("");
-
-      document.getElementById("process").innerHTML = process
-        .map(
-          (p) => `
-            <article class="project">
-              <div class="project-title">
-                <strong>${escapeHtml(p.title)}</strong>
-                <span>${escapeHtml(p.year)}</span>
-              </div>
-              <p>${escapeHtml(p.description)}</p>
-            </article>`
-        )
-        .join("");
-
       document.getElementById("copyright").textContent =
         "© " + new Date().getFullYear() + " LBM project";
     </script>
